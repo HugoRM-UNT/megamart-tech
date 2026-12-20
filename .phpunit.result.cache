@@ -1,0 +1,1 @@
+{"version":2,"defects":{"Tests\\Unit\\CashierControllerTest::test_controller_defines_receipt_email_method":7},"times":{"Tests\\Unit\\CashierControllerTest::test_controller_defines_receipt_email_method":0.196}}
